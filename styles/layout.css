@@ -1,0 +1,11 @@
+#app{
+  display: grid;
+  grid-template-columns: 32.7% 67.3%;
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+main{
+  overflow: auto;
+}
