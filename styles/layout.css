@@ -1,11 +1,45 @@
 #app{
   display: grid;
-  grid-template-columns: 32.7% 67.3%;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.25rem;
 
+  padding-block: 1.25rem;
   height: 100vh;
   overflow: hidden;
 }
 
+aside{
+  padding: 2rem;
+  border-radius: .75rem;
+
+  background-image: url(../assets/Background.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  & .aside-container{
+    max-width: 21rem;
+  }
+
+  & h2{
+    margin-block: 1rem .25rem;
+  }
+
+  & p{
+    color: var(--text-heading);
+    font: var(--body-md);
+    font-weight: 300;
+  }
+}
+
 main{
   overflow: auto;
+  background-color: var(--shape-body);
+  border-radius: .75rem;
+  padding-block: 5rem;
+
+  & .main-container{
+    max-width: 35rem;
+    margin-inline: auto;
+  }
 }
