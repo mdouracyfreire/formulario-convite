@@ -1,0 +1,55 @@
+.about-event {
+  & .radio-wrapper{
+    display: flex;
+    width: 100%;
+    border-radius: .5rem;
+    border: 1px solid var(--input-stroke);
+    background-color: var(--input-base);
+    padding: .25rem;
+    gap: .25rem;
+
+    font: var(--body-sm);
+    color: var(--text-body);
+
+  }
+
+  & .radio-inner{
+    position: relative;
+    flex: 1;
+    border-radius: .5rem;
+    border: 1px solid transparent;
+    
+
+      & input, & input:focus, & input:hover{
+        all: unset;
+        position: absolute;
+        inset: 0;
+      }
+
+      & span{
+        font: var(--body-sm);
+        height: 1rem;
+      }
+
+      &:hover, &:focus-within, &:has(:checked){
+        background-color: var(--input-stroke);
+
+        & svg path{
+          fill: var(--brand-light)
+        }
+
+        & span{
+          color: var(--text-heading);
+          font-weight: 600;
+        }
+      }
+  }
+
+  & .radio-item{
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    padding-block: .65625rem;
+    font: var(--body-sm);
+  }
+}
