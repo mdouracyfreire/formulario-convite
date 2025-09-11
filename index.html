@@ -24,6 +24,62 @@
       <div class="main-container">
         <h1>Crie seu convite</h1>
       </div>
+
+      <form method="post" enctype="multipart/form-data">
+        <fieldset class="about-event">
+          <legend>
+            <img src="assets/icons/calendar.svg" alt="Ícone de um calendário">
+            <span>Sobre o evento</span>
+          </legend>
+
+          <div class="input-wrapper">
+            <label for="event-title">Título</label>
+            <input type="text" name="event-title" id="event-title" placeholder="Nome do evento">
+          </div>
+
+          <div class="flex">
+            <div class="input-wrapper">
+              <label for="start-datetime-event">Início</label>
+              <input type="datetime-local" name="start-datetime-event" id="start-datetime-event" >
+            </div>
+
+            <div class="input-wrapper">
+              <label for="end-datetime-event">Fim</label>
+              <input type="datetime-local" name="end-datetime-event" id="end-datetime-event">
+            </div>
+          </div>
+
+          <div class="flex">
+            <div class="input-wrapper">
+              <label>Tipo</label>
+
+              <div class="radio wrapper flex">
+                <div class="radio-inner">
+                  <input type="radio" name="type-event" id="in-person" value="in-person">
+                  <img src="assets/icons/building.svg" alt="Ícone de um prédio">
+                  <span>Presencial</span>
+                </div>
+
+                <div class="radio-inner">
+                  <input type="radio" name="type-event" id="online" value="online">
+                  <img src="assets/icons/video.svg" alt="Ícone de uma câmera">
+                  <span>Online</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="local-event">Local</label>
+              <input type="text" placeholder="Link ou endereço">
+            </div>
+          </div>
+
+          <div class="textarea-wrapper">
+            <label for="details-event">Descrição</label>
+            <textarea name="details-event" id="details-event" placeholder="Escreva sobre os detalhes do evento"></textarea>
+          </div>
+        </fieldset>
+      </form>
     </main>
   </div>
 </body>

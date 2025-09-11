@@ -1,0 +1,26 @@
+@import url(fields/index.css);
+
+form{
+  margin-top: 2.5rem;
+  max-width: 35rem;
+  margin-inline: auto;
+}
+
+fieldset{
+  border: none;
+  display: grid;
+  gap: 1rem;
+}
+
+fieldset + fieldset{
+  margin-top: 3rem;
+}
+
+legend{
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font: var(--heading-sm);
+  line-height: 1.25rem;
+  margin-bottom: 1.5rem;
+}
