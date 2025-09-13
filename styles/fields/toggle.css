@@ -1,0 +1,50 @@
+.toggle-wrapper{
+  & .toggle-inner{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+    & label{
+      margin: 0;
+
+      &[for="theme-toggle"]::after{
+        content: 'Escuro';
+      }
+    }
+
+    & input, & input:focus, & input:hover{
+    all: unset;
+    width: 4rem;
+    height: 2rem;
+    border: 0.0625rem solid var(--input-stroke);
+    background-color: var(--input-base);
+    border-radius: 1rem;
+    position: relative;
+  }
+
+  & input::before{
+    content: '';
+    width: 1.75rem;
+    height: 1.75rem;
+    background-color: var(--input-stroke);
+    position: absolute;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: .3s;
+  }
+
+  & input:checked {
+    background-color: var(--brand-light);
+
+    &::before{
+      background-color: var(--text-heading);
+      transform: translateX(2rem);
+    }
+
+    & ~ label[for="theme-toggle"]::after{
+      content: 'Claro';
+    }
+  }
+}
