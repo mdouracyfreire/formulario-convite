@@ -1,55 +1,143 @@
 .about-event {
-  & .radio-wrapper{
+  & .radio-wrapper {
     display: flex;
     width: 100%;
-    border-radius: .5rem;
+    border-radius: 0.5rem;
     border: 1px solid var(--input-stroke);
     background-color: var(--input-base);
-    padding: .25rem;
-    gap: .25rem;
+    padding: 0.25rem;
+    gap: 0.25rem;
 
     font: var(--body-sm);
     color: var(--text-body);
-
   }
 
-  & .radio-inner{
+  & .radio-inner {
     position: relative;
     flex: 1;
-    border-radius: .5rem;
+    border-radius: 0.5rem;
     border: 1px solid transparent;
-    
 
-      & input, & input:focus, & input:hover{
+    & input,
+    & input:focus,
+    & input:hover {
+      all: unset;
+      position: absolute;
+      inset: 0;
+    }
+
+    & span {
+      font: var(--body-sm);
+      height: 1rem;
+    }
+
+    &:hover,
+    &:focus-within,
+    &:has(:checked) {
+      background-color: var(--input-stroke);
+
+      & svg path {
+        fill: var(--brand-light);
+      }
+
+      & span {
+        color: var(--text-heading);
+        font-weight: 600;
+      }
+    }
+  }
+
+  & .radio-item {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-block: 0.65625rem;
+    font: var(--body-sm);
+  }
+}
+
+.personalization {
+  & .colors {
+    & .radio-wrapper {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    & .radio-inner {
+      position: relative;
+      width: 2.5rem;
+      height: 2.5rem;
+      padding: 0.25rem;
+      border-radius: 50%;
+      background-color: var(--shape-button);
+      border: 0.125rem solid transparent;
+
+      & label {
+        width: 100%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+
+        &[for="brand-light"] {
+          background-color: var(--brand-light);
+        }
+
+        &[for="navy"] {
+          background-color: var(--navy);
+        }
+
+        &[for="purple"] {
+          background-color: var(--purple);
+        }
+
+        &[for="pink"] {
+          background-color: var(--pink);
+        }
+
+        &[for="fuschia"] {
+          background-color: var(--fuschia);
+        }
+
+        &[for="danger"] {
+          background-color: var(--danger);
+        }
+
+        &[for="orange"] {
+          background-color: var(--orange);
+        }
+
+        &[for="yellow"] {
+          background-color: var(--yellow);
+        }
+
+        &[for="lime"] {
+          background-color: var(--lime);
+        }
+
+        &[for="green"] {
+          background-color: var(--green);
+        }
+
+        &[for="cyan"] {
+          background-color: var(--cyan);
+        }
+      }
+
+      & input,
+      & input:focus,
+      & input:hover {
         all: unset;
         position: absolute;
         inset: 0;
+        border-radius: 50%;
       }
 
-      & span{
-        font: var(--body-sm);
-        height: 1rem;
+      &:hover,
+      &:focus-within {
+        border-color: var(--brand-light);
       }
-
-      &:hover, &:focus-within, &:has(:checked){
-        background-color: var(--input-stroke);
-
-        & svg path{
-          fill: var(--brand-light)
-        }
-
-        & span{
-          color: var(--text-heading);
-          font-weight: 600;
-        }
-      }
+    }
   }
 
-  & .radio-item{
-    display: flex;
-    justify-content: center;
-    gap: .5rem;
-    padding-block: .65625rem;
-    font: var(--body-sm);
-  }
+  
 }
