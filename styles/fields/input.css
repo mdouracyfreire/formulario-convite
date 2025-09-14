@@ -2,7 +2,7 @@ input, textarea, select{
   appearance: none;
   width: 100%;
   border-radius: .5rem;
-  border: 1px solid var(--input-stroke);
+  border: 0.125rem solid var(--input-stroke);
   background-color: var(--input-base);
   padding: .8125rem 1rem;
   font: var(--body-md);
@@ -35,4 +35,24 @@ input[type="datetime-local"]{
 
 textarea{
   height: 8.5rem;
+}
+
+& input{
+  &:invalid{
+    border: 0.125rem solid var(--danger);
+  }
+
+  &[required] + .error{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+
+    font: var(--body-xs);
+    color: var(--danger);
+  }
+
+  &:valid + .error{
+    display: none;
+  }
 }

@@ -4,16 +4,14 @@ form{
   margin-top: 2.5rem;
   max-width: 35rem;
   margin-inline: auto;
+  display: grid;
+  gap: 3rem;
 }
 
 fieldset{
   border: none;
   display: grid;
   gap: 1rem;
-}
-
-fieldset + fieldset{
-  margin-top: 3rem;
 }
 
 legend{
